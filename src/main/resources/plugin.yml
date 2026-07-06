@@ -1,0 +1,10 @@
+name: SwarmEvolution
+version: '${version}'
+main: io.papermc.swarmevolution.SwarmEvolution
+api-version: '1.21'
+description: 플레이어 행동을 관찰해 몹이 학습하는 군체 진화 플러그인
+author: hanjun
+commands:
+  swarm:
+    description: 군체 게임 제어 (start/stop/status)
+    usage: /swarm <start|stop|status>
